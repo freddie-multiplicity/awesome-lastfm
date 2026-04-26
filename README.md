@@ -36,6 +36,7 @@
 
 ## Scrobble Analyzers
 
+- [CAИON](https://multiplicity.fm/) - A personalised editorial archive that generates all-time album rankings and AI-driven taste portraits from Last.fm or Apple Music data.
 - [explr.fm](https://mold.github.io/explr/) - analyze the geographic location
   of your Last.fm scrobbles
 - [Last.fm Time Charts](https://pmcdonough8133.github.io/last.timer/) - make
